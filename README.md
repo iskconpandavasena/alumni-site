@@ -9,16 +9,15 @@ No build step, no backend, no dependencies.
 | Path | Page |
 |------|------|
 | `/` | Home |
-| `/retreat2023/` | Conscious You Retreat 2023 |
 | `/the-vedanta/` | The Vedanta retreat centre |
 | `/omnom/` | OMNOM restaurant & yoga space |
 | `/patron/` | Become a Patron (Outreach Patron Programme) |
 
 ## What was intentionally left out
 
-- The newsletter signup form (home page) and the retreat booking form — all backend
-  functionality was skipped per the rewrite brief. "Book Now" / "Book a Table" buttons
-  are placeholders (`#`).
+- The newsletter signup form and all backend functionality were skipped per the
+  rewrite brief. "Book a Table" buttons are placeholders (`#`).
+- The Conscious You Retreat 2023 page (event long past) was removed after launch.
 - The Gravity Forms / WPBakery / WordPress stack — everything is hand-written static HTML.
 
 Kept: the patron Direct Debit PDF (static download), the external CiviCRM donation link,
